@@ -42,4 +42,3 @@ CREATE VIEW film_titles_ratings_Assignment9_JM AS
 SELECT title, rating
 FROM film;
 -- don't forget to answer question 7 in the read me file
-Horizantal 
